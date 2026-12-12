@@ -17,14 +17,24 @@ export const projectsConfig: ProjectsConfig = withUserConfig("projects", {
 	description: "$t:projectsBanner",
 	categories: [
 		{
-			key: "theme",
-			label: "Theme",
-			icon: "material-symbols:palette-outline-rounded",
+			key: "quant",
+			label: "量化",
+			icon: "material-symbols:trending-up-rounded",
 		},
 		{
-			key: "android",
-			label: "Android",
-			icon: "material-symbols:android-rounded",
+			key: "econometrics",
+			label: "计量经济学",
+			icon: "material-symbols:analytics-rounded",
+		},
+		{
+			key: "macroeconomics",
+			label: "宏观经济",
+			icon: "material-symbols:account_balance-rounded",
+		},
+		{
+			key: "notes",
+			label: "笔记",
+			icon: "material-symbols:menu_book-rounded",
 		},
 	],
 	// disabledKeys: [],

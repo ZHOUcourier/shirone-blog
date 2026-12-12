@@ -34,11 +34,11 @@ export const friendsData: FriendItem[] = [
 	},
 	{
 		id: 3,
-		title: "Material 3",
+		title: "Shirone Theme",
 		imgurl: "https://avatars.githubusercontent.com/u/19478152?v=4&s=640",
-		desc: "Material Design 3 — the next generation of Material Design",
-		siteurl: "https://m3.material.io",
-		tags: ["Design"],
+		desc: "Material 3 Expressive blog theme",
+		siteurl: "https://github.com/LyraVoid/Shirone",
+		tags: ["Theme"],
 	},
 ];
 

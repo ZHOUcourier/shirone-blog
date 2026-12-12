@@ -6,81 +6,72 @@ import type { TimelineItem } from "@/types/timelineConfig";
 
 export const timelineData: TimelineItem[] = [
 	{
-		title: "Shirone Theme M3E Major Architecture Upgrade",
-		date: "2026.08",
-		category: "milestone",
-		subtitle: "Open Source Project",
+		title: "LocalQuant 量化投研平台",
+		date: "2025",
+		category: "project",
+		subtitle: "个人项目",
 		description:
-			"Refactored the entire blog theme into a Material 3 Expressive atomic component system with token-driven styling, complete keyboard navigation, and full accessibility compliance.",
+			"开发本地量化投研平台，支持因子研究与策略验证，基于 QMT 数据源。",
 		highlights: [
-			"Implemented dynamic HCT palette calculation and state layer tokens",
-			"Added multi-page capabilities: Timeline, Skills, Projects, and Protected Albums",
-			"Zero-error strict type-checking and automated visual regression locks",
+			"设计并实现了本地化数据基础设施",
+			"构建了因子研究与策略验证框架",
 		],
-		tags: ["Astro", "Svelte 5", "M3E", "Tailwind 4"],
+		tags: ["Python", "QMT", "量化投资"],
 		links: [
 			{
-				label: "GitHub Repository",
-				url: "https://github.com/LyraVoid/Shirone",
+				label: "GitHub",
+				url: "https://github.com/ZHOUcourier/localquant",
 				icon: "fa6-brands:github",
 			},
 		],
-		icon: "material-symbols:rocket-launch-rounded",
-		featured: true,
-	},
-	{
-		title: "Senior Frontend Engineer",
-		date: "2025.03 – Present",
-		category: "career",
-		subtitle: "Technology Lab",
-		location: "Tokyo, Japan",
-		description:
-			"Leading frontend architecture, web performance optimization, and interactive design system development for modern web platforms.",
-		highlights: [
-			"Spearheaded design system unification across web products",
-			"Reduced core bundle load times by 40% using modern SSR and asset pipelines",
-		],
-		tags: ["TypeScript", "Architecture", "Performance", "Design System"],
-		icon: "material-symbols:work-rounded",
-		featured: true,
-	},
-	{
-		title: "Full-Stack Web Application Launch",
-		date: "2024.11",
-		category: "project",
-		subtitle: "Independent Creation",
-		description:
-			"Designed and built an end-to-end creative workflow application with real-time collaboration and cloud synchronization.",
-		highlights: [
-			"Designed intuitive fluid canvas interface with low-latency interaction",
-			"Built serverless backend APIs with edge caching and relational persistence",
-		],
-		tags: ["Svelte", "Node.js", "PostgreSQL", "Cloudflare"],
 		icon: "material-symbols:deployed-code-outline-rounded",
+		featured: true,
 	},
 	{
-		title: "Computer Science & Engineering Degree",
-		date: "2020.09 – 2024.06",
+		title: "浙江工商大学 金融学",
+		date: "2023 – 至今",
 		category: "education",
-		subtitle: "University of Technology",
-		location: "Hangzhou, China",
+		subtitle: "本科在读",
+		location: "杭州, 中国",
 		description:
-			"Focused on computer systems, software engineering, human-computer interaction, and distributed architectures.",
+			"主修金融学，研究方向为量化投资、宏观经济与计量经济学。",
 		highlights: [
-			"Graduated with honors and outstanding graduate thesis award",
-			"Led university open source student community and hackathons",
+			"学习金融理论与量化分析方法",
+			"参与学术研究与项目实践",
 		],
-		tags: ["Computer Science", "Algorithms", "Software Engineering"],
+		tags: ["金融学", "量化投资", "计量经济学"],
 		icon: "material-symbols:school-rounded",
+		featured: true,
 	},
 	{
-		title: "Started Personal Blog & Tech Notes",
-		date: "2022.04",
-		category: "life",
-		subtitle: "First Step into Tech Writing",
+		title: "贝叶斯时间序列分析",
+		date: "2024",
+		category: "project",
+		subtitle: "学术研究",
 		description:
-			"Published my first article online and began documenting frontend exploration, creative coding, and personal reflections.",
-		tags: ["Blogging", "Writing", "Open Web"],
+			"研究贝叶斯时间序列分析在经济计量中的应用。",
+		highlights: [
+			"实现贝叶斯统计方法",
+			"应用于经济时间序列数据",
+		],
+		tags: ["MATLAB", "贝叶斯统计", "时间序列"],
+		links: [
+			{
+				label: "GitHub",
+				url: "https://github.com/ZHOUcourier/Bayesian-Time-Series-Analysis-Econometrics",
+				icon: "fa6-brands:github",
+			},
+		],
+		icon: "material-symbols:analytics-rounded",
+	},
+	{
+		title: "开始个人博客",
+		date: "2024-09",
+		category: "life",
+		subtitle: "技术写作的第一步",
+		description:
+			"建立个人博客，分享技术笔记与学习心得。",
+		tags: ["博客", "写作", "分享"],
 		icon: "material-symbols:edit-note-rounded",
 	},
 ];

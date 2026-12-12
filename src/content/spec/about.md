@@ -1,3 +1,28 @@
+# About Me
+
+Hi there! Welcome to my little corner of the internet.
+
+::github{repo="ZHOUcourier/ZHOUcourier.github.io"}
+
+## ✦ What I Do
+
+I'm a student who enjoys exploring quantitative finance, macroeconomics, and econometrics. I like building things with Python and MATLAB, and occasionally writing about what I learn along the way.
+
+## ✦ Selected Projects
+
+- **LocalQuant** — a local quantitative investment research platform built with Python and QMT data
+- **Bayesian Time Series Analysis** — applying Bayesian methods to economic time series data
+- **Matlab RBC IS-LM-FE** — implementing macroeconomic models in MATLAB
+
+## ✦ Connect
+
+- **GitHub**: [ZHOUcourier](https://github.com/ZHOUcourier)
+- **Email**: alpherg_zhou@foxmail.com
+
+Feel free to reach out about quantitative finance, macroeconomics, or anything else!
+
+---
+
 # About Shirone
 
 Welcome to the demo site of **Shirone** (白音) — an expressive, anime-inspired blog theme built on the **Material 3 Expressive (M3E)** design system.

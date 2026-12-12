@@ -135,6 +135,20 @@ export const LinkPresets: Record<string, NavBarLink> = {
 		external: true,
 		pageKey: "github",
 	},
+	/**
+	 * 历史版本入口：旧站以独立 GitHub Pages 项目仓挂在子路径下。
+	 * 两个子项都是同域相对路径，因此不标记 external。
+	 */
+	LegacyHexo: {
+		name: "旧版 · hexo（2024-11 → 2026-09）",
+		url: "/old_hexo_blog/",
+		icon: "material-symbols:archive-outline-rounded",
+	},
+	LegacyEarly: {
+		name: "旧版 · 早期（2024-04 → 2024-11）",
+		url: "/old_ZHOUcourier.github.io/",
+		icon: "material-symbols:archive-outline-rounded",
+	},
 };
 
 const defaultNavBarConfig: NavBarConfig = {
@@ -160,6 +174,8 @@ const defaultNavBarConfig: NavBarConfig = {
 				// LinkPresets.Categories,
 				// LinkPresets.Tags,
 				LinkPresets.About,
+				LinkPresets.LegacyHexo,
+				LinkPresets.LegacyEarly,
 				LinkPresets.GitHub,
 			],
 		},

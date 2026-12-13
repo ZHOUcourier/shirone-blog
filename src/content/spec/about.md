@@ -1,51 +1,32 @@
-# About Me
+# 关于我
 
-Hi there! Welcome to my little corner of the internet.
+**Victor Zhou**（ZHOUcourier）
 
-::github{repo="ZHOUcourier/ZHOUcourier.github.io"}
+通识课太无聊的时候，写的。套套模板，记录一些日常的思绪和技术性的参考资料。
 
-## ✦ What I Do
+## ✦ 我在做什么
 
-I'm a student who enjoys exploring quantitative finance, macroeconomics, and econometrics. I like building things with Python and MATLAB, and occasionally writing about what I learn along the way.
+金融学在读，方向是量化投资、宏观经济与计量经济学。平时用 Python 和 MATLAB 搭东西，偶尔把学到的东西写下来。
 
-## ✦ Selected Projects
+- **LocalQuant** — 基于 Python + QMT 数据源的本地量化投研平台
+- **贝叶斯时间序列分析** — 用贝叶斯方法处理宏观经济时间序列
+- **Matlab RBC IS-LM-FE** — 在 MATLAB 里实现宏观经济模型
 
-- **LocalQuant** — a local quantitative investment research platform built with Python and QMT data
-- **Bayesian Time Series Analysis** — applying Bayesian methods to economic time series data
-- **Matlab RBC IS-LM-FE** — implementing macroeconomic models in MATLAB
+## ✦ 关于这个站点
 
-## ✦ Connect
+这个博客换过好几轮：最早是 Hexo + Typography 主题，后来是 Hexo + Fluid，现在跑在 Astro + Shirone 上。
 
-- **GitHub**: [ZHOUcourier](https://github.com/ZHOUcourier)
-- **Email**: alpherg_zhou@foxmail.com
+早期那两个版本还留着，可以翻：
 
-Feel free to reach out about quantitative finance, macroeconomics, or anything else!
+- [hexo 版（截至 2025-02）](/old_hexo_blog/) — Typography 主题，纯文字阅读
+- [早期快照（截至 2024-11）](/old_ZHOUcourier.github.io/) — 更早的一版
 
----
+## ✦ 联系我
 
-# About Shirone
+- **GitHub**：[ZHOUcourier](https://github.com/ZHOUcourier)
+- **Gitee**：[ZHOUcourier](https://gitee.com/ZHOUcourier)
+- **GitCode**：[ZHOUcourier](https://gitcode.com/ZHOUcourier)
+- **Bilibili**：[space.bilibili.com/625065720](https://space.bilibili.com/625065720)
+- **Email**：[alpherg_zhou@foxmail.com](mailto:alpherg_zhou@foxmail.com)
 
-Welcome to the demo site of **Shirone** (白音) — an expressive, anime-inspired blog theme built on the **Material 3 Expressive (M3E)** design system.
-
-::github{repo="LyraVoid/Shirone"}
-
-## ✦ Design & Philosophy
-
-Shirone aims to combine the warmth of expressive anime aesthetics with the rigor of modern web engineering:
-
-- **Dynamic Chromatic Spell**: Full dynamic HCT palette generation responding seamlessly to light/dark modes and user preferences with zero layout shifts.
-- **Seamless Shell Navigation**: Persistent application shell driven by Swup for continuous music playback, smooth page transitions, and preserved state.
-- **Rich Story Grimoire**: Markdown and MDX authoring with KaTeX math, Mermaid diagrams, interactive admonitions, expressive code blocks, and adaptive image galleries.
-- **Zero Extra Burden**: Optional integrations (comments, analytics, music widgets) load dynamically on demand — zero DOM footprint and zero bundle overhead when disabled.
-
-## ✦ Tech Stack
-
-- **Framework**: [Astro 7](https://astro.build/) & [Svelte 5](https://svelte.dev/) (Runes-driven islands)
-- **Styling**: [Tailwind CSS 4](https://tailwindcss.com/) & [Stylus](https://stylus-lang.com/)
-- **Design Standard**: [Material 3 Expressive](https://m3.material.io/)
-- **Typography**: Outfit & Yozai (悠哉圆体) with automated build-time subsetting
-- **Search Engine**: [Pagefind](https://pagefind.app/) offline full-text search
-
-## ✦ Credits
-
-- **Font**: [Yozai Font (悠哉字体)](https://github.com/lxgw/yozai-font) by [lxgw](https://github.com/lxgw)
+量化投资、宏观经济，或者别的什么，都欢迎来找我聊。

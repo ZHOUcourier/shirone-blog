@@ -304,6 +304,7 @@ export const gamesData: GameItem[] = [
 	},
 	{
 		id: "genshin-impact",
+		cover: "/assets/games/genshin-impact.webp",
 		name: "原神",
 		developer: "HoYoverse（米哈游）",
 		category: "open-world",
@@ -316,6 +317,7 @@ export const gamesData: GameItem[] = [
 	},
 	{
 		id: "honkai-star-rail",
+		cover: "/assets/games/honkai-star-rail.webp",
 		name: "崩坏：星穹铁道",
 		developer: "HoYoverse（米哈游）",
 		category: "rpg",
@@ -328,6 +330,7 @@ export const gamesData: GameItem[] = [
 	},
 	{
 		id: "zenless-zone-zero",
+		cover: "/assets/games/zenless-zone-zero.webp",
 		name: "绝区零",
 		developer: "HoYoverse（米哈游）",
 		category: "action",
@@ -340,6 +343,7 @@ export const gamesData: GameItem[] = [
 	},
 	{
 		id: "petland",
+		cover: "/assets/games/petland.webp",
 		name: "星布谷地",
 		developer: "HoYoverse（米哈游）",
 		category: "casual",
@@ -352,6 +356,7 @@ export const gamesData: GameItem[] = [
 	},
 	{
 		id: "arknights-endfield",
+		cover: "/assets/games/arknights-endfield.webp",
 		name: "明日方舟：终末地",
 		developer: "Hypergryph（鹰角网络）",
 		category: "rpg",

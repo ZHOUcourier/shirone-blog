@@ -16,6 +16,16 @@ export const profileConfig: ProfileConfig = withUserConfig("profile", {
 			url: "https://github.com/ZHOUcourier",
 		},
 		{
+			name: "Gitee",
+			icon: "simple-icons:gitee",
+			url: "https://gitee.com/ZHOUcourier",
+		},
+		{
+			name: "GitCode",
+			icon: "simple-icons:gitcode",
+			url: "https://gitcode.com/ZHOUcourier",
+		},
+		{
 			name: "Bilibili",
 			icon: "fa6-brands:bilibili",
 			url: "https://space.bilibili.com/625065720",

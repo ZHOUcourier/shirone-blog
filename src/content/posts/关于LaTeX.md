@@ -780,7 +780,7 @@ Just choose `xelatex', no `pdflatex' or `latex' and so on.}
 
 - 在VSCode的扩展商店中安装LaTeX Workshop插件
 
-  {% asset_img workshop.png 安装LaTeX Workshop插件 %} 
+  ![安装LaTeX Workshop插件](/assets/images/posts/latex/workshop.webp) 
 
   $\LaTeX$的PATH应该是会自动配置的，Win和Mac上都一样，不需要额外的操作。
 
@@ -791,14 +791,14 @@ Just choose `xelatex', no `pdflatex' or `latex' and so on.}
 
     在VSCode中打开创建的文件夹，接着选择文件->将工作区另存为。
 
-    {% asset_img image.png "将工作区另存为" %}
+    ![将工作区另存为](/assets/images/posts/latex/image.webp)
 
     我们把工作区保存在该文件夹目录下即可。
 
   - 配置工作区
     创建完工作区，我们就需要配置工作区，记住既然我们创建了工作区，那么所有的操作都在工作区内进行就可以了，切记不要去别的地方操作，那是没用的。
 
-    {% asset_img image-1.png "配置工作区" %}
+    ![配置工作区](/assets/images/posts/latex/image-1.webp)
     将下述代码直接贴入`.code-workspace`文件中，下面我们再来谈谈这些代码的具体作用。
     
     
@@ -953,11 +953,11 @@ Just choose `xelatex', no `pdflatex' or `latex' and so on.}
 其实还有编译包括目录的文档的时候也需要两次编译，两次编译期间不要清理辅助文件。以及显然，`latex-workshop.latex.recipes`的每个`recipe`名字可以更改。
 
 - 单击`SyncTeX from cursor`即可正向搜索。
-  {% asset_img cursor.png "正向搜索" %}
+  ![正向搜索](/assets/images/posts/latex/cursor.webp)
 
 
 - 反向同步的内部查看器：ctrl/cmd +点击(默认)或双击
-  {% asset_img back.png "反向同步" %}
+  ![反向同步](/assets/images/posts/latex/back.webp)
 
 
 

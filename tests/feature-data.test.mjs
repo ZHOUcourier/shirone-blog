@@ -25,39 +25,52 @@ describe("Feature Data & Resolver Tests", () => {
 	});
 
 	it("resolveProjectsData applies disabledKeys correctly", () => {
+		const items = [
+			{ key: "alpha", name: "Alpha" },
+			{ key: "beta", name: "Beta" },
+			{ key: "gamma", name: "Gamma" },
+		];
 		const config = {
 			enable: true,
 			categories: [],
-			disabledKeys: ["folkpatch"],
+			disabledKeys: ["beta"],
 		};
-		const resolved = resolveProjectsData(config);
-		assert.ok(resolved.some((p) => p.key === "shirone"));
-		assert.ok(resolved.some((p) => p.key === "kernelpatch"));
-		assert.ok(!resolved.some((p) => p.key === "folkpatch"));
+		const resolved = resolveProjectsData(config, items);
+		assert.ok(resolved.some((p) => p.key === "alpha"));
+		assert.ok(resolved.some((p) => p.key === "gamma"));
+		assert.ok(!resolved.some((p) => p.key === "beta"));
 	});
 
 	it("resolveSkillsData applies disabledNames correctly", () => {
+		const items = [
+			{ name: "Rust", level: 90, category: "language" },
+			{ name: "COBOL", level: 10, category: "language" },
+		];
 		const config = {
 			enable: true,
 			categories: [],
-			disabledNames: ["PHP"],
+			disabledNames: ["COBOL"],
 		};
-		const resolved = resolveSkillsData(config);
-		assert.ok(resolved.some((s) => s.name === "TypeScript"));
-		assert.ok(!resolved.some((s) => s.name === "PHP"));
+		const resolved = resolveSkillsData(config, items);
+		assert.ok(resolved.some((s) => s.name === "Rust"));
+		assert.ok(!resolved.some((s) => s.name === "COBOL"));
 	});
 
 	it("resolveTimelineData applies disabledTitles and order correctly", () => {
+		const items = [
+			{ title: "Second Job", date: "2022.01" },
+			{ title: "First Job", date: "2020.01" },
+			{ title: "Internship", date: "2019.01" },
+		];
 		const config = {
 			enable: true,
 			categories: [],
 			order: "asc",
-			disabledTitles: ["Senior Frontend Engineer"],
+			disabledTitles: ["Second Job"],
 		};
-		const resolved = resolveTimelineData(config);
-		assert.ok(!resolved.some((t) => t.title === "Senior Frontend Engineer"));
-		// timelineData 中最旧的条目是 2020.09 – 2024.06 (Computer Science & Engineering Degree)
-		assert.equal(resolved[0].title, "Computer Science & Engineering Degree");
+		const resolved = resolveTimelineData(config, items);
+		assert.ok(!resolved.some((t) => t.title === "Second Job"));
+		assert.equal(resolved[0].title, "Internship");
 	});
 
 	it("resolveTimelineData sorts correctly by date in desc and asc order", () => {
@@ -81,13 +94,17 @@ describe("Feature Data & Resolver Tests", () => {
 	});
 
 	it("resolveDevicesData applies disabledIds correctly", () => {
+		const items = [
+			{ id: "laptop-a", name: "Laptop A", brand: "Brand", category: "desk", status: "active", description: "" },
+			{ id: "phone-b", name: "Phone B", brand: "Brand", category: "mobile", status: "active", description: "" },
+		];
 		const config = {
 			enable: true,
 			categories: [],
-			disabledIds: ["iphone-16-pro"],
+			disabledIds: ["phone-b"],
 		};
-		const resolved = resolveDevicesData(config);
-		assert.ok(resolved.some((d) => d.id === "macbook-pro-16"));
-		assert.ok(!resolved.some((d) => d.id === "iphone-16-pro"));
+		const resolved = resolveDevicesData(config, items);
+		assert.ok(resolved.some((d) => d.id === "laptop-a"));
+		assert.ok(!resolved.some((d) => d.id === "phone-b"));
 	});
 });

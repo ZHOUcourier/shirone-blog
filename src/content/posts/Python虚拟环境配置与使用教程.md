@@ -261,7 +261,7 @@ scikit-learn==1.2.2
 ---
 
 ## 写给零基础新手的开篇指南
-![虚拟环境工作原理示意图]独立房间，拥有专属的Python解释器和软件包仓库）
+虚拟环境就像给每个项目一个独立房间，拥有专属的 Python 解释器和软件包仓库。
 
 **先看一个生活案例**：你家的工具箱如果所有工具都混在一起，找螺丝刀时需要翻遍整个箱子。Python开发中的**虚拟环境**，就是给每个项目单独配置的工具抽屉，需要什么工具随时取用，互不干扰。
 
@@ -318,7 +318,6 @@ myenv/                  # 环境根目录
 3. 右键安装程序选择"以管理员身份运行"
 
 #### 2.2.2 安装过程关键步骤
-![conda安装界面](https://docs.conda.io/en/latest/_images/win-install-options.png)
 1. 安装类型选择：
    - **Just Me**（单用户）或**All Users**（需管理员权限）
 2. 安装路径：
@@ -446,7 +445,6 @@ conda install python=3.10
 ## 四、可视化工具推荐
 
 ### 4.1 Anaconda Navigator
-![Navigator界面](https://docs.anaconda.com/_images/nav-logo.png)
 - 图形化环境管理
 - 一键安装常见IDE
 - 包搜索可视化

@@ -21,8 +21,7 @@ draft: false
      conda --version
      jupyter --version
      ```
-     ![Anaconda安装界面截图](https://docs.anaconda.com/_images/win-install-options.png)
-  
+       
 - **macOS/Linux**：
   
   ```bash
@@ -37,8 +36,7 @@ draft: false
 #### 1.1.2 Anaconda Navigator 图形化启动
 - 打开应用列表中的 **Anaconda Navigator**  
 - 点击 **Jupyter Notebook/Lab** 的 "Launch" 按钮  
-  ![Navigator界面](https://docs.anaconda.com/_images/nav-launch-jupyterlab.png)
-
+  
 ### 1.2 独立安装 Jupyter（非Anaconda用户）
 ```bash
 # 创建专用环境（避免污染base环境）
@@ -92,7 +90,6 @@ python -m ipykernel install --user --name data_science --display-name "Python 3.
 | 删除指定内核   | `jupyter kernelspec remove kernel_name`                      |
 | 更新内核显示名 | 修改 `/usr/local/share/jupyter/kernels/kernel_name/kernel.json` |
 
-![内核选择界面](https://miro.medium.com/max/1400/1*Hh8WTW3aKv9t3_3vG5J9XQ.png)
 
 ---
 
@@ -143,6 +140,8 @@ files = !ls *.ipynb  # 捕获命令输出到变量
 
 ## 四、Jupyter Lab 深度扩展
 
+![JupyterLab 界面总览](/assets/images/posts/jupyterlab-interface.png)
+
 ### 4.1 必装扩展推荐
 | 扩展名称          | 功能         | 安装命令                                         |
 | ----------------- | ------------ | ------------------------------------------------ |
@@ -152,6 +151,8 @@ files = !ls *.ipynb  # 捕获命令输出到变量
 | jupyterlab-toc    | 目录生成器   | `conda install -c conda-forge jupyterlab-toc`    |
 
 ### 4.2 扩展管理全流程
+
+![扩展管理器界面](/assets/images/posts/jupyterlab-extensions.png)
 1. 安装Node.js（扩展运行依赖）：
    ```bash
    conda install -c conda-forge nodejs
@@ -159,8 +160,7 @@ files = !ls *.ipynb  # 捕获命令输出到变量
 2. 通过界面管理：
    - 打开左侧扩展面板（拼图图标）
    - 搜索 → 安装 → 启用  
-   ![扩展管理界面](https://jupyterlab.readthedocs.io/en/stable/_images/extensions.png)
-
+   
 3. 命令行维护：
    ```bash
    jupyter labextension list          # 查看已安装扩展
@@ -229,7 +229,6 @@ def fast_math(x):
 | 查看函数文档   | Shift + Tab             |
 | 分屏显示       | : 拖动标签页到编辑区域  |
 
-![Jupyter Lab界面标注图](https://jupyterlab.readthedocs.io/en/stable/_images/interface.png)
 
 ---
 

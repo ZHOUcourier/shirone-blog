@@ -11,38 +11,29 @@ import type { TrackDescriptor } from "@/types/musicConfig";
  * - cover: 封面图地址（可选；推荐相对 /src，亦支持 /public 或绝对 URL）
  * - source: 音频文件地址（相对 /public 或绝对 URL）
  * - duration: 曲目时长（秒，可选）
+ *
+ * 音频文件位于 public/assets/music/url/，文件名与下方 source 一一对应。
  */
 export const musicTracks: readonly TrackDescriptor[] = [
 	{
-		id: "dazbee",
-		title: "口笛で愛は歌えない",
-		artist: "Dazbee",
-		cover: "assets/images/music/dazbee.webp",
-		source: "/assets/music/url/dazbee.mp3",
-		duration: 241,
+		id: "i-really-want-to-stay-at-your-house",
+		title: "I Really Want to Stay at Your House",
+		artist: "Rosa Walton & Hallie Coggins",
+		source: "/assets/music/url/i-really-want-to-stay-at-your-house.mp3",
+		duration: 247,
 	},
 	{
-		id: "hitori",
-		title: "ひとり上手",
-		artist: "Kaya",
-		cover: "assets/images/music/hitori.webp",
-		source: "/assets/music/url/hitori.mp3",
-		duration: 253,
+		id: "kirameku-namida-wa-hoshi-ni",
+		title: "きらめく涙は星に",
+		artist: "タイナカ彩智（田井中彩智）",
+		source: "/assets/music/url/kirameku-namida-wa-hoshi-ni.mp3",
+		duration: 239,
 	},
 	{
-		id: "xryx",
-		title: "眩耀夜行",
-		artist: "スリーズブーケ",
-		cover: "assets/images/music/xryx.webp",
-		source: "/assets/music/url/xryx.mp3",
-		duration: 245,
-	},
-	{
-		id: "cl",
-		title: "春雷の頃",
-		artist: "22/7",
-		cover: "assets/images/music/cl.webp",
-		source: "/assets/music/url/cl.mp3",
-		duration: 242,
+		id: "in-love-with-myself",
+		title: "In Love With Myself",
+		artist: "Kalman Chodakiewitz, Eli Shiffman, Petite Meller",
+		source: "/assets/music/url/in-love-with-myself.mp3",
+		duration: 173,
 	},
 ];

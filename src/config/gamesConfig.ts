@@ -42,6 +42,36 @@ export const gamesConfig: GamesConfig = withUserConfig("games", {
 			description: "Action, fighting & shooters",
 		},
 		{
+			key: "strategy",
+			label: "Strategy",
+			icon: "material-symbols:chess-rounded",
+			description: "4X, grand strategy & city builders",
+		},
+		{
+			key: "simulation",
+			label: "Simulation",
+			icon: "material-symbols:factory-rounded",
+			description: "Farming, building & automation",
+		},
+		{
+			key: "racing",
+			label: "Racing",
+			icon: "material-symbols:speed-rounded",
+			description: "Racing & driving",
+		},
+		{
+			key: "horror",
+			label: "Horror",
+			icon: "material-symbols:dark-mode-outline-rounded",
+			description: "Horror & co-op scares",
+		},
+		{
+			key: "story",
+			label: "Story",
+			icon: "material-symbols:menu-book-outline-rounded",
+			description: "Visual novels & narrative games",
+		},
+		{
 			key: "casual",
 			label: "Casual",
 			icon: "material-symbols:extension-outline-rounded",

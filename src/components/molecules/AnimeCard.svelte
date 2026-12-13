@@ -64,10 +64,12 @@ const metaLine = $derived(
 				<Icon icon="material-symbols:play-arrow-rounded" />
 			</span>
 		{/if}
-		<span class="anime-card__rating">
-			<Icon icon="material-symbols:star-rounded" aria-hidden="true" />
-			<span>{anime.rating}</span>
-		</span>
+		{#if anime.rating > 0}
+			<span class="anime-card__rating">
+				<Icon icon="material-symbols:star-rounded" aria-hidden="true" />
+				<span>{anime.rating}</span>
+			</span>
+		{/if}
 	{/snippet}
 
 	{#if anime.link}

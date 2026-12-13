@@ -140,12 +140,12 @@ export const LinkPresets: Record<string, NavBarLink> = {
 	 * 两个子项都是同域相对路径，因此不标记 external。
 	 */
 	LegacyHexo: {
-		name: "旧版 · hexo（2024-11 → 2026-09）",
+		name: "旧版 · hexo（截至 2025-02）",
 		url: "/old_hexo_blog/",
 		icon: "material-symbols:archive-outline-rounded",
 	},
 	LegacyEarly: {
-		name: "旧版 · 早期（2024-04 → 2024-11）",
+		name: "早期快照（截至 2024-11）",
 		url: "/old_ZHOUcourier.github.io/",
 		icon: "material-symbols:archive-outline-rounded",
 	},

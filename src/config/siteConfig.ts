@@ -16,7 +16,8 @@ export const siteConfig: SiteConfig = withUserConfig("site", {
 	subtitle: "a site to share moments and soughts~",
 	// 电脑端顶栏标题与导航内容区域："left" 左对齐，"center" 居中。
 	topAppBar: {
-		contentAlign: "center",
+		// 导航条目较多（12 项），居中定位会挤压并裁掉最后一项，因此靠左自然排布。
+		contentAlign: "start",
 	},
 	// 显示设置面板控制：配置各项前端切换项的可见性（默认全部开启）。
 	displaySettings: {
@@ -117,8 +118,13 @@ export const siteConfig: SiteConfig = withUserConfig("site", {
 		style: "dual",
 	},
 	favicon: [
-		// 浏览器标签页图标，路径相对于 public 目录。
-		{ src: "/logo/icon.webp" },
+		// 浏览器标签页图标，路径相对于 public 目录（取自博主头像）。
+		{ src: "/favicon/avatar-32.png", sizes: "32x32" },
+		{ src: "/favicon/avatar-64.png", sizes: "64x64" },
+		{ src: "/favicon/avatar-128.png", sizes: "128x128" },
+		{ src: "/favicon/avatar-192.png", sizes: "192x192" },
+		{ src: "/favicon/avatar-512.png", sizes: "512x512" },
+		{ src: "/favicon/avatar-180.png", sizes: "180x180" },
 	],
 });
 

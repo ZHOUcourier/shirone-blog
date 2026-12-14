@@ -18,7 +18,7 @@ export const profileConfig: ProfileConfig = withUserConfig("profile", {
 		{
 			name: "Gitee",
 			icon: "simple-icons:gitee",
-			url: "https://gitee.com/ZHOUcourier",
+			url: "https://gitee.com/alphergzhou",
 		},
 		{
 			name: "GitCode",

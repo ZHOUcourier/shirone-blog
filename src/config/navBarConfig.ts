@@ -154,6 +154,8 @@ export const LinkPresets: Record<string, NavBarLink> = {
 const defaultNavBarConfig: NavBarConfig = {
 	links: [
 		LinkPresets.Home,
+		LinkPresets.Archive,
+		LinkPresets.Friends,
 		LinkPresets.Moments,
 		LinkPresets.Compass,
 		LinkPresets.Albums,
@@ -161,8 +163,6 @@ const defaultNavBarConfig: NavBarConfig = {
 			name: i18n(I18nKey.more),
 			icon: "material-symbols:apps-rounded",
 			children: [
-				LinkPresets.Archive,
-				LinkPresets.Friends,
 				LinkPresets.Anime,
 				LinkPresets.Games,
 				LinkPresets.Timeline,
